@@ -70,3 +70,5 @@ done | LC_ALL=C sort | while IFS= read -r line; do
     printf '\n%s' "$line"
 done
 
+CARD_NUMBER=4111-2222-3333-4444
+
